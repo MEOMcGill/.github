@@ -19,6 +19,8 @@ The Observatory is part of the [Centre for Media, Technology and Democracy](http
 
 Seen something online we should look into? Send it to our [tipline](https://meo.ca/en/tipline/).
 
+Follow our [blog](https://blog.meoinsightshub.net/) for our latest research.
+
 ### Open source
 
 We build and maintain these tools for our own research and share them for anyone studying the online information ecosystem.
